@@ -9,7 +9,7 @@
 2. **[Особенности моделей](02-models.md)** — Wan, LTX-Video, HunyuanVideo, Sora 2, Veo 3, Kling.
 3. **[h3-ncnn-vulkan (MiniMax H3)](03-h3-ncnn-vulkan.md)** — режимы T2VA/FL2VA/Ref2VA, флаги CLI, пресеты, память.
 4. **[Источники](04-sources.md)** — подшивка всех ссылок ресёрча.
-5. **[Журнал артефактов](template.md)** — шаблон MANIFEST: промпт → seed → параметры → вердикт.
+5. **[Журнал артефактов](journal.md)** — шаблон MANIFEST: промпт → seed → параметры → вердикт.
 
 ## Быстрый старт (TL;DR)
 
