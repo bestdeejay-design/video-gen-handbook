@@ -1,3 +1,4 @@
 artifacts/*
-!artifacts/TEMPLATE.md
+!artifacts/template.md
+site/
 .DS_Store

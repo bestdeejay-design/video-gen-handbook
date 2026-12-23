@@ -1,0 +1,58 @@
+site_name: Video-Gen Handbook
+site_description: Практический хендбук по генеративным видео-моделям — методология, промпты, параметры
+site_author: bestdeejay-design
+repo_url: https://github.com/bestdeejay-design/video-gen-handbook
+repo_name: bestdeejay-design/video-gen-handbook
+
+theme:
+  name: material
+  language: ru
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/bestdeejay-design/video-gen-handbook
+  generator: false
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 4
+  - pymdownx.highlight:
+      anchor_linenums: true
+
+plugins:
+  - search
+
+nav:
+  - Главная: index.md
+  - Методология: 01-methodology.md
+  - Модели: 02-models.md
+  - h3-ncnn-vulkan (MiniMax H3): 03-h3-ncnn-vulkan.md
+  - Источники: 04-sources.md
+  - Журнал артефактов: template.md
