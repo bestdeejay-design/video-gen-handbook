@@ -10,6 +10,7 @@
 3. **[h3-ncnn-vulkan (MiniMax H3)](03-h3-ncnn-vulkan.md)** — режимы T2VA/FL2VA/Ref2VA, флаги CLI, пресеты, память.
 4. **[Источники](04-sources.md)** — подшивка всех ссылок ресёрча.
 5. **[Журнал артефактов](journal.md)** — шаблон MANIFEST: промпт → seed → параметры → вердикт.
+6. **[Артефакты: Shimmer ч.1](artifacts-shimmer-ch01.md)** — живой пример: 6 keyframes кейса Shimmer глава 1, seed-журнал, QC-вердикты.
 
 ## Быстрый старт (TL;DR)
 
