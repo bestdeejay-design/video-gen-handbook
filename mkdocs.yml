@@ -4,6 +4,9 @@ site_author: bestdeejay-design
 repo_url: https://github.com/bestdeejay-design/video-gen-handbook
 repo_name: bestdeejay-design/video-gen-handbook
 
+docs_dir: docs_src
+site_dir: site
+
 theme:
   name: material
   language: ru
