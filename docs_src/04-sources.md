@@ -23,6 +23,3 @@
 - [nihui/h3-ncnn-vulkan (GitHub)](https://github.com/nihui/h3-ncnn-vulkan) — код (Apache-2.0), флаги, таблицы памяти
 - [Веса nihui-szyl/h3-ncnn (Hugging Face)](https://huggingface.co/nihui-szyl/h3-ncnn) — веса (MiniMax H3 Community License)
 - [MiniMax H3 on Any Vulkan GPU (ComfyUI Wiki)](https://comfyui-wiki.com/news/2026-12-01-h3-ncnn-vulkan) — обзор проекта
-
----
-[Главная](/) · [Методология](/docs/01-methodology) · [Модели](/docs/02-models) · [h3-ncnn-vulkan](/docs/03-h3-ncnn-vulkan) · [Источники](/docs/04-sources)

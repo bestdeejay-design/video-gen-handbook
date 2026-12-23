@@ -78,6 +78,3 @@ watermark, jittery motion, flickering`. Расширять по факту бр�
 - [Sora Prompt Guide (Wink AI)](https://wink.ai/blog/sora-prompt-guide)
 - [AI Filmmaking with Sora, Veo & Kling](https://www.genaintel.com/guides/ai-filmmaking-with-sora-veo-kling-ultimate-guide)
 - [AI Video Prompts: Runway, Kling and Gemini Alternatives](https://giallostudio.it/en/blog/ai-video-prompts)
-
----
-[Главная](/) · [Методология](/docs/01-methodology) · [Модели](/docs/02-models) · [h3-ncnn-vulkan](/docs/03-h3-ncnn-vulkan) · [Источники](/docs/04-sources)

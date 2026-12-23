@@ -53,6 +53,9 @@ markdown_extensions:
 plugins:
   - search
 
+not_in_nav:
+  - 404.md
+
 nav:
   - Главная: index.md
   - Методология: 01-methodology.md
