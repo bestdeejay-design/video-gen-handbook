@@ -1,5 +1,3 @@
 artifacts/*
 !artifacts/TEMPLATE.md
 .DS_Store
-docs/
-artifacts/
