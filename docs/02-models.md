@@ -41,4 +41,4 @@ API отдаёт seed, 720p/1080p, 5–10 с. Поддерживает multi-sho
   сокращают время итераций (например, few-step LoRA).
 
 ---
-[Главная](../index.md) · [Методология](../docs/01-methodology) · [Модели](../docs/02-models) · [h3-ncnn-vulkan](../docs/03-h3-ncnn-vulkan) · [Источники](../docs/04-sources)
+[Главная](/) · [Методология](/docs/01-methodology) · [Модели](/docs/02-models) · [h3-ncnn-vulkan](/docs/03-h3-ncnn-vulkan) · [Источники](/docs/04-sources)

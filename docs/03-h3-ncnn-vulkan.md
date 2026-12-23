@@ -93,4 +93,4 @@ h3-ncnn-vulkan -s 640,352 -f 124 -l 50 -r 2026 --ram-budget 16384 --vram-budget 
 ```
 
 ---
-[Главная](../index.md) · [Методология](../docs/01-methodology) · [Модели](../docs/02-models) · [h3-ncnn-vulkan](../docs/03-h3-ncnn-vulkan) · [Источники](../docs/04-sources)
+[Главная](/) · [Методология](/docs/01-methodology) · [Модели](/docs/02-models) · [h3-ncnn-vulkan](/docs/03-h3-ncnn-vulkan) · [Источники](/docs/04-sources)
