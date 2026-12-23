@@ -23,6 +23,7 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: Светлая тема
+  font: false
   features:
     - navigation.sections
     - navigation.top
